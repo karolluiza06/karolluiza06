@@ -47,8 +47,16 @@ Graduanda em **Ciência da Computação na UNIFEI** e Técnica em Informática p
 ### Estatísticas no GitHub
 
 <div align="center">
-  <img height="215em" src="https://github-readme-stats.vercel.app/api?username=karolluiza06&show_icons=true&theme=dracula&title_color=a855f7&icon_color=c084fc&text_color=e2e8f0&bg_color=16161e&count_private=true" />
-  <img height="215em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=karolluiza06&layout=compact&langs_count=8&theme=dracula&title_color=a855f7&text_color=e2e8f0&bg_color=16161e" />
+  <table>
+    <tr>
+      <td align="center" valign="middle">
+        <img height="200em" src="https://github-readme-stats.vercel.app/api?username=karolluiza06&show_icons=true&theme=dracula&title_color=a855f7&icon_color=c084fc&text_color=e2e8f0&bg_color=16161e&count_private=true" alt="Estatísticas do GitHub" />
+      </td>
+      <td align="center" valign="middle">
+        <img height="200em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=karolluiza06&layout=compact&langs_count=7&theme=dracula&title_color=a855f7&text_color=e2e8f0&bg_color=16161e" alt="Linguagens mais usadas" />
+      </td>
+    </tr>
+  </table>
 </div>
 
 ---
@@ -56,7 +64,7 @@ Graduanda em **Ciência da Computação na UNIFEI** e Técnica em Informática p
 ### Cobrinha nos Commits
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/karolluiza06/karolluiza06/output/github-contribution-grid-snake-purple.svg" alt="Cobrinha roxa comendo os commits" />
+  <img src="https://raw.githubusercontent.com/karolluiza06/karolluiza06/output/github-contribution-grid-snake-purple.svg?v=1" alt="Cobrinha roxa comendo os commits" />
 </div>
 
 ---
