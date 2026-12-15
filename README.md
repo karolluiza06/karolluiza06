@@ -1,4 +1,4 @@
-<!-- Banner de entrada com imagem em movimento atrás + animação de texto a começar pelo nome -->
+
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:16161e,50:4c1d95,100:8b5cf6&height=200&section=header&animation=twinkling&text=KAROL&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o%20-%20Full-Stack%20e%20Mobile&descAlignY=63&descSize=16" width="100%" />
 </div>
@@ -60,8 +60,6 @@ Graduanda em **Ciência da Computação na UNIFEI** e Técnica em Informática p
 </div>
 
 ---
-
-### Cobrinha nos Commits
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/karolluiza06/karolluiza06/output/github-contribution-grid-snake-purple.svg?v=1" alt="Cobrinha roxa comendo os commits" />
